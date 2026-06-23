@@ -1,0 +1,13 @@
+rank,procedure,category,national_low_usd,national_avg_usd,national_high_usd,cheapest_state,cheapest_state_avg_usd,priciest_state,priciest_state_avg_usd
+1,"Exam, cleaning & X-rays",preventive,46,185,319,Alabama,155,California,235
+2,Composite filling (1 tooth),basic,82,206,410,Alabama,170,California,260
+3,"Deep cleaning (SRP, per quadrant)",basic,154,220,320,Alabama,185,California,280
+4,Tooth extraction,basic,69,273,729,Alabama,230,California,350
+5,Professional teeth whitening,cosmetic,273,592,911,Alabama,495,California,755
+6,Root canal,major,456,1002,1367,Alabama,835,California,1275
+7,Porcelain veneer (per tooth),cosmetic,845,1127,1803,Alabama,940,California,1433
+8,Dental crown,major,456,1185,1822,Alabama,990,California,1510
+9,Full set of dentures (both arches),major,547,2734,7289,Alabama,2280,California,3480
+10,"Braces (traditional, full case)",ortho,2885,3606,4868,Alabama,3007,California,4586
+11,Single dental implant (complete),excluded,3155,4507,6310,Alabama,3759,California,5733
+12,All-on-4 (per arch),excluded,10606,13828,25057,Alabama,11535,California,17605
